@@ -1,0 +1,162 @@
+
+# ==========================================
+# AEGIS-Agent - Git Ignore
+# ==========================================
+
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python tooling and caches
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.hypothesis/
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Frontend environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Credentials and certificates
+secrets/
+credentials/
+*.pem
+*.key
+
+
+# ==========================================
+# IDE & Editors
+# ==========================================
+
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.swo
+
+
+# ==========================================
+# Operating System
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+
+*.log
+logs/
+*.tmp
+*.bak
+*.temp
+
+
+# ==========================================
+# Machine Learning
+# ==========================================
+
+# Generated model artifacts
+*.pkl
+*.joblib
+*.model
+*.onnx
+*.h5
+*.pt
+*.pth
+
+# Generated model storage
+data/models/
+
+
+# ==========================================
+# Network Monitoring & Packet Captures
+# ==========================================
+
+*.pcap
+*.pcapng
+
+
+# ==========================================
+# Data & Datasets
+# ==========================================
+
+# Ignore generated and potentially sensitive datasets
+data/raw/
+data/processed/
+
+# Ignore local database files
+*.db
+*.sqlite
+*.sqlite3
+
+
+# ==========================================
+# Frontend - React / Vite / Node.js
+# ==========================================
+
+node_modules/
+dist/
+.next/
+out/
+coverage/
+
+# Vite and build caches
+.vite/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.orig
+*.rej
